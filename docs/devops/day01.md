@@ -25,6 +25,6 @@ Xem [số liệu chi tiết](media-ci-baseline.md) và [ảnh tổng hợp từ 
 
 ## Quy tắc nhánh main
 
-Khi kiểm tra ban đầu, GitHub API trả về `protected=false` và danh sách ruleset trống. Ảnh màn hình tạo quy tắc chỉ thể hiện cấu hình dự kiến. Xem [trạng thái bàn giao](branch-protection.md) và [ảnh tổng hợp từ GitHub API](../evidence/day01/05-main-status.png). Chưa đạt yêu cầu hai người duyệt. Chỉ bật required check sau khi Jenkins trả kết quả thật về GitHub.
+GitHub API xác nhận [protect-main](branch-protection.md) đang áp dụng trên `main`. Mọi thay đổi phải qua PR, không có bypass, không cho phép xóa nhánh hoặc force push. Lab cá nhân đang để 0 approval nên chưa đạt yêu cầu hai người duyệt. Chỉ bật required check sau khi Jenkins trả kết quả thật về GitHub.
 
 Xem [bản đồ 14 thành phần](services.md) và [quy tắc chọn phạm vi CI](ci-scope.md).
